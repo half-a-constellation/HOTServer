@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # hotcli <command...>   e.g. hotcli status | hotcli set name My Room | hotcli players | hotcli start
 # Windows version
 $AppId = 3707400

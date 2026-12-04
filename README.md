@@ -5,7 +5,7 @@
 ![Release](https://img.shields.io/github/v/release/half-a-constellation/HOTServer)
 ![License](https://img.shields.io/github/license/half-a-constellation/HOTServer)
 
-# **A headless server mod for On-Together: Virtual Co-Working.**
+# **A server mod for On-Together: Virtual Co-Working.**
 
 ### Run a server 24/7 without having to babysit it.
 
