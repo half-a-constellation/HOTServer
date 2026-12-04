@@ -1,76 +1,117 @@
-# HOTServer
-**A headless server mod for the game On-Together: Virtual Co-Working**
+![HOTServer / HOTCtl](https://raw.githubusercontent.com/half-a-constellation/HOTServer/main/docs/images/logos/hotserver-hotctl.png)
 
-Just don’t run it on a cheap VPS in summer *wink*
-
-![Linux](https://img.shields.io/badge/Linux-tested-brightgreen?logo=linux&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-experimental-orange?logo=windows&logoColor=white)
-![BepInEx](https://img.shields.io/badge/BepInEx-5.4.23.5-blue)
+![Linux](https://img.shields.io/badge/Linux-compatible-brightgreen?logo=linux&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-compatible-brightgreen?logo=windows&logoColor=white)
 ![Release](https://img.shields.io/github/v/release/half-a-constellation/HOTServer)
 ![License](https://img.shields.io/github/license/half-a-constellation/HOTServer)
-> **Thunderstore / mod manager users:** the mod alone isn't enough. You also need the HOTServer scripts to start and control the server: download `HOTServer-Scripts_<version>.zip` from the [GitHub releases](https://github.com/half-a-constellation/HOTServer/releases).
 
-## DISCLAIMER
-The mod only runs when the game is started by `hotcli start`. If you wish to play on the same system, just launch the game from Steam.
-Mod manager installs (r2modman, Gale) are experimental.
+# **A headless server mod for On-Together: Virtual Co-Working.**
 
-## Features
+### Run a server 24/7 without having to babysit it.
 
-### Server Compatibility
-You no longer need an extra laptop to run an OT server. This mod works in a cloud VPS and has passed a 10h test on a Microsoft Azure Standard D2as v6 (2 vcpus, 8 GiB memory) instance.
+![Screenshot: HOTCtl Overview screen](https://raw.githubusercontent.com/half-a-constellation/HOTServer/main/docs/images/screens/Overview.png)
 
-### Auto recover and reboot
-Schedule server reboots at a specific time to prevent memory buildup.
-A service can automatically attempt to restart the server when it detects a crash.
+Normally an On-Together server only exists while someone has the window open, running the game.  
+HOTServer runs and manages the server for you, on your PC or a cloud server, with or without a GPU. The HOTCtl app lets you run it like a proper server: restarts, moderation, chat and stats, all from one window.
 
-### ZERO GPU Usage.
-Since the game runs headless, it only uses your CPU. No utilization on GPU or VRAM. Feel free to run another game or graphically intensive task in the background.
+## What it can do
 
-### Mod Support
-Being a mod itself, it's compatible with other BepInEx mods (such as Heartbeat). If there is any problem, please open an Issue.
+- **Run the server without playing.**  
+  The game opens your room automatically with your server name, player limit, visibility, settings and tags.  
+  The game can run headless; no window or GPU usage, so feel free to play another game while hosting ;\)  
+  Or hide and show itself too!, if you're the type of occasionally text and check on the server.
+- **Manage itself**  
+  Server crashed or process hung? Steam weekly maintenance or downtime? Steam dropping your server? HOTServer will re-host your lobby with the same settings.
+- **Advanced moderation**  
+  Mute someone to prevent them from sending any messages,  
+  Kick someone (not a ban) from the lobby, while still allowing them to rejoin,  
+  Ban someone who already left your lobby, and much more, all within one screen.
+- **Run in the cloud**  
+  Thats right. HOTServer is VPS-compatible, allowing you to host your server 24/7 in a cloud server instead of a spare laptop lying around or your own desktop.
+- **Smart scheduled restarts**  
+  To keep memory buildup in check, pick the times and days your server restarts. Smart restarts wait until the server is empty, up to a max wait limit you set, so nobody gets kicked mid-session.  
+  Give players get a heads-up in chat 30, 15, 5 or 1 minutes before your scheduled restart.
+- **Send welcome messages**  
+  Greet everyone who joins with your own message! Welcome new players, restate rules or promote your own discord server
+- **Talk as the server and send private messages**  
+  Send messages in the global chat as the server, or message one player privately, which only they will be able to see.
+- **Manage join requests and reports**  
+  Accept or deny join requests and read player reports, all from one screen.
+- **Keep a track of what's happening**  
+  A live log of the chat for you to keep up, see whos online, their ID card and their steam profile.
+- **Advanced server analytics**  
+  See how many people were online over upto 4 weeks, your busiest hours and your quietest one. HOTCtl reads and saves the stats when open, and automaically recommends off-peak hours for scheduled restarts.
+- **Change settings live**  
+  Server name, visibility, request to join and tags **can be changed on the fly without restarting the server!** Only a few settings like voice chat and player limit require a restart.
+- **Allow you to play the game normally**  
+  And in the chance you don't feel like hosting a server today, and want to join someone else, just launch the game normally from steam!
+- **Mod Support**  
+  Being a mod itself, it's compatible with other BepInEx mods (such as Heartbeat). If there is any problem, please open an Issue.
+- **Be super lightweight.. and optimize the game**  
+  The mod does not add overhead on top of the game. By enabling headless mode, you infact save 1.2 GiB VRAM, GPU usage and 1.2 GiB RAM on servers!
 
-### Lightweight and Optimized
-Uses only ~1.1 GiB of RAM, compared to 1.1 GiB RAM + 1.2 GiB VRAM when hosting by playing the game normally.
-Adds no overhead on top of the game. This mod simply enables the creation of the server using the game's own functionality.
+## Take a look
 
-## Config
-All your server information and config data lives in `GAME_FOLDER/BepInEx/config/awe.hotserver.cfg` (or your manager's `BepInEx/config`). If you wish to edit it manually, you can.
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/half-a-constellation/HOTServer/main/docs/images/screens/Players.png" width="380" alt="Players"><br><b>Players</b></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/half-a-constellation/HOTServer/main/docs/images/screens/Moderation.png" width="380" alt="Moderation"><br><b>Moderation</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/half-a-constellation/HOTServer/main/docs/images/screens/Schedule.png" width="380" alt="Schedule"><br><b>Schedule</b></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/half-a-constellation/HOTServer/main/docs/images/screens/Activity.png" width="380" alt="Activity"><br><b>Activity</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/half-a-constellation/HOTServer/main/docs/images/screens/Console.png" width="380" alt="Console"><br><b>Console</b></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/half-a-constellation/HOTServer/main/docs/images/screens/Server.png" width="380" alt="Server"><br><b>Server</b></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="https://raw.githubusercontent.com/half-a-constellation/HOTServer/main/docs/images/screens/Settings.png" width="380" alt="Settings"><br><b>Settings</b></td>
+  </tr>
+</table>
 
-## Setup
-### Mod manager installations (r2modman, Gale) - experimental  
-See [Mod manager setup guide](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/mod-manager.md) for running HOTServer with a mod manager installation.
+## Install
 
-### Manual installation (Standard BepInEx)
-See the [Windows setup guide](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/windows.md) for running HOTServer on a windows desktop.  
-See the [Linux setup guide](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/linux.md) for running HOTServer on a linux desktop.  
-See the [VPS setup guide](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/vps.md) for running HOTServer on a linux cloud server.  
+1. Install BepInEx, or install HOTServer with a mod manager (BepInEx comes with it).
+2. Put the `HOTServer` folder from the release into `BepInEx/plugins/`.
+3. Open [HOTCtl](https://github.com/half-a-constellation/HOTCtl/releases/latest) and follow the instructions.
+4. Start the server using [HOTCtl](https://github.com/half-a-constellation/HOTCtl/releases/latest) and follow the instructions.
 
+Detailed setup: [Windows](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/windows.md) · [Linux](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/linux.md) · [VPS](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/vps.md) · [Mod manager](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/mod-manager.md)
 
-## CLI Usage
+## Commands
 
-| Command | What it does |
-| --- | --- |
-| `hotcli help` | Lists all commands |
-| `hotcli setup` | Runs setup (runs automatically the first time) |
-| `hotcli start` | Starts the server (Runs steam game) |
-| `hotcli status` | Shows server status (Lobby ID, Player count, Lobby name, next reboot, HOTWatch) |
-| `hotcli players` | Lists everyone in the lobby with SteamID and name |
-| `hotcli config` | Shows current server settings |
-| `hotcli set name <servername>` | Changes the server name |
-| `hotcli set maxplayers <number>` | Changes the player limit |
-| `hotcli set public true\|false` | Changes the server visibility |
-| `hotcli set voice true\|false` | Enables / disables voicechat functionality |
-| `hotcli set request true\|false` | Enables / disables 'request to join' |
-| `hotcli set reboot <HH:MM\|off>` | Sets the daily reboot time (24h format), or turns it off |
-| `hotcli tag add <tag>` | Adds a tag to the lobby (focus, mature, chill, break, modded) |
-| `hotcli tag remove <tag>` | Removes a tag from the lobby (focus, mature, chill, break, modded) |
-| `hotcli stop` | Stops the server |
-| `hotcli reboot` | Reboots the server |
-| `hotcli start hotwatch` | Starts HOTWatch in the background |
-| `hotcli stop hotwatch` | Stops HOTWatch |
+Dont worry about commands ;\) HOTCtl manages all of this for you.  
+You can run `hotcli` commands in the GUI itself, or if you'd rather use a terminal or a server without a screen, find the scripts in `BepInEx/plugins/HOTServer/scripts/` (`hotcli.ps1` on Windows).
+
+Here a few commands you may want to know
+
+```sh
+hotcli start                    # start the server
+hotcli status                   # display server status
+hotcli set name My Server       # change the server name
+hotcli restart                  # restart the server
+hotcli help                     # lists every command with its explanation
+```
+
+use `hotcli help` or `help` (Terminal or GUI) for the full list
+
+## Manual config editing
+
+Settings live in `BepInEx/config/awe.hotserver.cfg` (or your manager's `BepInEx/config`). You can edit it manually when the server is not running
+
+## Updating
+
+After updating, launch the game once and and quit, before changing any settings.
+
+## Help
+
+[FAQ](https://github.com/half-a-constellation/HOTServer/blob/main/docs/FAQ.md) · [Report a bug](https://github.com/half-a-constellation/HOTServer/issues) · [Download HOTCtl](https://github.com/half-a-constellation/HOTCtl)
 
 ## Contributing
+
 Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
-This project is licensed under the MIT License - see the LICENSE file for details.
+
+HOTServer is licensed under the AGPL-3.0 License - see the COPYRIGHT file for details.

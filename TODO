@@ -1,6 +1,4 @@
-Complete the docs of vm installation
-Implement a GUI that utilizes hotcli and hotwatch
-Add chat log functionality. Also add 'send message as host' or something like that
-Allow the gui to connect to remote ssh, find hotcli (else download in a set location) and then allow you to control the server from the gui on your system (with ssh key support)
+Add remote vm functionality for hotctl (choose key file, enter user name and ip, sudo password if exists)
+(potentially future) memory and compute optimizations as a plugin like hotfix so i dont have to run behind it every patch
 
-(potentially future) memory and compute optimizations like Sodium/FerriteCore, as a plugin like hotwatch so i dont have to run behind it every patch
+Update the docs (again) to match the new GUI approach

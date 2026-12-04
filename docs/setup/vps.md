@@ -161,11 +161,11 @@ pkill -f OnTogether.exe
 ~/HOTServer/linux_run.sh
 ```
 Use `hotcli` to edit your config (or edit `BepInEx/config/awe.hotserver.cfg` manually), then run `hotcli start`.  
-`hotcli status` shows the lobby once the server is up.
+`hotcli status` shows the server ID once the server is up.
 
 ### 11. HOTWatch (Optional)
 `hotcli start hotwatch` handles crashes, prolonged hangs and scheduled reboots.
 
 ### Notes
 - Nothing starts HOTServer after the VPS restarts. The virtual screen comes back on its own, but you have to run `hotcli start` manually. Just ssh and run it.
-- Steam may log you out at times, or you may have sync issues. If you notice that `hotcli status` doesn't show that the lobby started after a while, run step 4 to connect and see what the issue is.
+- Steam may log you out at times, or you may have sync issues. If you notice that `hotcli status` doesn't show that the server started after a while, run step 4 to connect and see what the issue is.

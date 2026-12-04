@@ -8,7 +8,7 @@ Set the launch options (Steam → On-Together → Properties → Launch Options)
 Download the latest `HOTServer-dll_<version>.zip` from the [releases](https://github.com/half-a-constellation/HOTServer/releases), extract it anywhere and copy the `HOTServer` folder into `BepInEx/plugins/` inside the game folder.  
 Also download and extract `HOTServer-Scripts_<version>.zip`. It contains the necessary scripts to start and manage the server.  
 ### 4. Run the game once more to generate the config file
-The mod creates `BepInEx/config/awe.hotserver.cfg` and stays idle, so you can set the lobby name before the first real start.
+The mod creates `BepInEx/config/awe.hotserver.cfg` and stays idle, so you can set the server name before the first real start.
 ### 5. Edit your server config and run the game!
 Open `linux_run.sh` in the extracted HOTServer-Scripts folder and use `hotcli` to edit your config, or edit your config manually at `BepInEx/config/awe.hotserver.cfg`. Then, run `hotcli start` to run the server
 ### 6. HOTWatch (Optional)
