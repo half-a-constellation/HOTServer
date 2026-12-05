@@ -1,6 +1,6 @@
 # Build output
-src/hotserver.plugin/bin/
-src/hotserver.plugin/obj/
+src/bin/
+src/obj/
 
 # IDE
 .vs/

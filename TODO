@@ -2,3 +2,4 @@ Add remote vm functionality for hotctl (choose key file, enter user name and ip,
 (potentially future) memory and compute optimizations as a plugin like hotfix so i dont have to run behind it every patch
 
 Update the docs (again) to match the new GUI approach
+Ship the scripts with HOTCtl and move them to the 

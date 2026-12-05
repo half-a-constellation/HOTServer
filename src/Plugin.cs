@@ -7,7 +7,7 @@ using Steamworks;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-[BepInPlugin("awe.hotserver", "HOTServer", "0.6.0")]
+[BepInPlugin("awe.hotserver", "HOTServer", "0.6.1")]
 public partial class HOTServerPlugin : BaseUnityPlugin
 {
     public static HOTServerPlugin Instance;
