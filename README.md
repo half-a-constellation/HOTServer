@@ -72,12 +72,11 @@ HOTServer runs and manages the server for you, on your PC or a cloud server, wit
 
 ## Install
 
-1. Install BepInEx, or install HOTServer with a mod manager (BepInEx comes with it).
-2. Put the `HOTServer` folder from the release into `BepInEx/plugins/`.
-3. Open [HOTCtl](https://github.com/half-a-constellation/HOTCtl/releases/latest) and follow the instructions.
+1. Install BepInEx if not already installed (your mod manager, if any, should automatically install this).
+3. Download and run [HOTCtl](https://github.com/half-a-constellation/HOTCtl/releases/latest) and follow the instructions. It automatically installs HOTServer into the game folder
 4. Start the server using [HOTCtl](https://github.com/half-a-constellation/HOTCtl/releases/latest) and follow the instructions.
 
-Detailed setup: [Windows](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/windows.md) · [Linux](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/linux.md) · [VPS](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/vps.md) · [Mod manager](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/mod-manager.md)
+<!-- Detailed setup: [Windows](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/windows.md) · [Linux](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/linux.md) · [VPS](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/vps.md) · [Mod manager](https://github.com/half-a-constellation/HOTServer/blob/main/docs/setup/mod-manager.md) -->
 
 ## Commands
 
